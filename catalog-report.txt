@@ -1,0 +1,113 @@
+NIMBUS ANIME CATALOG BUILDER 4 — REPORT
+========================================
+Generated: 2026-12-23T19:15:52+00:00
+Builder version: 5.0
+Anime Offline Database version/date: 2026-12-13
+Anime Offline Database license: Open Data Commons Open Database License (ODbL) v1.0 + Database Contents License (DbCL) v1.0
+Main catalogue records: 31,287
+
+COMPLETENESS
+------------
+No release-year cutoff was applied.
+No MAL score threshold was applied.
+No finished-airing-only filter was applied.
+TV, movie, OVA, ONA, special and unknown formats are retained.
+Records with known release year: 30,512/31,287
+Records with unknown release year (still included): 775
+Records with at least one source tag: 31,089/31,287
+Records with at least one genre: 31,179/31,287
+Records with at least one normalized theme: 29,410/31,287
+Source rows without any MAL ID (not importable): 7,578
+Ambiguous source records quarantined for manual review: 17
+
+THEME / ISEKAI AUDIT
+--------------------
+Records with an explicit or exact-alias Isekai tag: 1,339
+Records with both Fantasy genre and Isekai theme: 889
+Important: Anime Offline Database documents tags as a non-curated mixture of genres and tags.
+The builder retains original tags and only splits exact known genre labels; it does not guess from titles or synopsis.
+Theme coverage therefore depends on the tags actually present in the upstream database.
+
+OFFICIAL MAL API ENRICHMENT
+--------------------------
+Records with MAL mean score: 20,578/31,287
+Ranking feed crawl counts:
+  all: 30993 rows in 62 pages
+  airing: 336 rows in 1 pages
+  upcoming: 604 rows in 2 pages
+  bypopularity: 30993 rows in 62 pages
+  favorite: 31258 rows in 63 pages
+
+FORMAT COVERAGE
+---------------
+CM: 535
+MOVIE: 5,197
+MUSIC: 4,738
+ONA: 4,532
+OVA: 4,301
+PV: 392
+SPECIAL: 1,798
+TV: 8,893
+TV_SPECIAL: 823
+UNKNOWN: 78
+
+YEAR COVERAGE (most recent first)
+---------------------------------
+Unknown: 775
+2029: 2
+2028: 12
+2027: 292
+2026: 1,133
+2025: 1,184
+2024: 1,247
+2023: 1,288
+2022: 1,282
+2021: 1,296
+2020: 1,225
+2019: 1,257
+2018: 1,236
+2017: 1,283
+2016: 1,261
+2015: 1,125
+2014: 1,112
+2013: 1,001
+2012: 995
+2011: 944
+2010: 795
+2009: 720
+2008: 615
+2007: 586
+2006: 565
+2005: 506
+2004: 442
+2003: 435
+2002: 414
+2001: 433
+
+DATA SOURCES
+------------
+Anime Offline Database: https://github.com/cedya77/anime-offline-database/releases/download/latest/anime-offline-database.jsonl
+Continuation repository: https://github.com/cedya77/anime-offline-database
+Original project: https://github.com/manami-project/anime-offline-database
+Optional official MyAnimeList API v2 ranking feeds: all, airing, upcoming, bypopularity, favorite.
+Optional legacy Nimbus catalogue: exact MAL ID overlay only.
+Public Jikan API is not used; its operator announced discontinuation effective 2026-10-01.
+
+SOURCE RECORDS NEEDING REVIEW
+-----------------------------
+Ambiguous rows are not assigned to an arbitrary MAL ID and do not stop the import.
+Their full original records are written to source-issues.jsonl with line number and candidate IDs.
+
+FIELDS DELIBERATELY NOT COLLECTED
+--------------------------------
+Synopsis, background, user reviews, source/adaptation prose, and title-name-only matches.
+
+LICENSE / ATTRIBUTION
+---------------------
+The Anime Offline Database is published under ODbL 1.0 / DbCL 1.0.
+Redistribution of the derived database must preserve the applicable ODbL obligations and attribution.
+Attribution: cedya77 continuation and original manami-project work.
+Individual provider metadata can have additional rights/terms; this builder records exact source references.
+
+SQLite: nimbus-catalog.sqlite
+JSON: nimbus-anime-catalog.json
